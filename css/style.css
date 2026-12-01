@@ -2115,6 +2115,18 @@ a {
   text-underline-offset: .2em;
 }
 
+/* The credit sits inside a sentence, so it needs an underline to read as a link */
+.foot__year a {
+  text-decoration: underline;
+  text-decoration-color: rgb(244 241 234 / .35);
+  text-underline-offset: .2em;
+  white-space: nowrap;
+}
+
+.foot__year a:hover {
+  text-decoration-color: currentColor;
+}
+
 @media (max-width: 619px) {
   .foot {
     padding-bottom: 3rem;
